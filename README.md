@@ -12,7 +12,7 @@ To make my sketch interactive, I used keyPressed, so please try seeing what happ
 
 Inspiration pages:
 https://openprocessing.org/@u224308/1975272
-https://www.dear-data.com/week-52-a-week-of-goodbye/  (Giorgia's work)
+\n https://www.dear-data.com/week-52-a-week-of-goodbye/  (Giorgia's work)
 https://www.dear-data.com/week-44-a-week-of-distractions/  (Giorgia's work)
 https://www.dear-data.com/week-34-a-week-of-urban-wildlife/  (Giorgia's work)
 https://www.dear-data.com/week-26-a-week-of-workspace/  (Giorgia's work)
