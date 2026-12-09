@@ -11,17 +11,28 @@ Please note that there are 2 different overall shapes in the sketch, which are d
 To make my sketch interactive, I used keyPressed, so please try seeing what happens after pressing down on a key and how it changes the way you view the sketch. 
 
 Inspiration pages:
-https://openprocessing.org/@u224308/1975272
-\n https://www.dear-data.com/week-52-a-week-of-goodbye/  (Giorgia's work)
+
+https://openprocessing.org/@u224308/1975272 
+
+https://www.dear-data.com/week-52-a-week-of-goodbye/  (Giorgia's work)
+
 https://www.dear-data.com/week-44-a-week-of-distractions/  (Giorgia's work)
+
 https://www.dear-data.com/week-34-a-week-of-urban-wildlife/  (Giorgia's work)
+
 https://www.dear-data.com/week-26-a-week-of-workspace/  (Giorgia's work)
+
 http://www.generative-gestaltung.de/2/sketches/?01_P/P_2_0_03
+
 https://dam.org/museum/artists_ui/artists/wilson-mark/skew/
 
 Not as much but found really interesting:
+
 https://www.dear-data.com/week-05/  (Both)
+
 https://www.dear-data.com/by-week/#/week-01/  (Both)
+
 http://www.generative-gestaltung.de/2/sketches/?01_P/P_2_2_2_02
+
 http://www.generative-gestaltung.de/2/sketches/?02_M/M_1_2_01
 
