@@ -129,7 +129,7 @@ class DoubleOct {
   }
 
   void mainOctagon(float x, float y, float z) {
-    //float angle=0;  //PI/4 //PI/2  //3*PI/4  //PI  //5*PI/4  //3*PI/2  //7*PI/4
+    
     decideRotation();
 
     pushMatrix();
